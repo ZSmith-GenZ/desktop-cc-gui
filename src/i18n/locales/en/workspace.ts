@@ -311,7 +311,7 @@ const workspace = {
     deleteWorkspaceWillHappenTitle: "What will happen:",
     deleteWorkspaceWillNotHappenTitle: "What will not happen:",
     deleteWorkspaceEffectListOnly:
-      "The workspace will be removed from the ccgui list only.",
+      "The workspace will be removed from the GZ Hub list only.",
     deleteWorkspaceEffectSessions:
       "Active sessions under this workspace (and linked worktrees) will be closed.",
     deleteWorkspaceEffectDeleteWorktrees:
