@@ -44,7 +44,7 @@ const supportedLanguages = new Set<SupportedLanguage>(
   SUPPORTED_LANGUAGES.map((entry) => entry.code),
 );
 
-const DEFAULT_LANGUAGE: SupportedLanguage = "zh";
+const DEFAULT_LANGUAGE: SupportedLanguage = "en";
 
 type LocalePackLoader = () => Promise<{ default: Record<string, unknown> }>;
 
