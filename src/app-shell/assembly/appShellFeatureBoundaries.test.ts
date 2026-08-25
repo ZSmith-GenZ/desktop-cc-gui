@@ -1,5 +1,5 @@
 import { readdirSync, readFileSync, statSync } from "node:fs";
-import { dirname, join, relative } from "node:path";
+import { dirname, join, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 
@@ -38,7 +38,8 @@ describe("appShellFeatureBoundaries (T3.5/T3.6/T3.7)", () => {
     expect(flows).toContain("useAppShellSearchRadarSection");
   });
 
-  it("keeps features/* free of new app-shell internal imports (T3.7)", () => {
+  // 冷盘全量文件遍历在 Windows 上可能超过默认 5s 超时
+  it("keeps features/* free of new app-shell internal imports (T3.7)", { timeout: 30_000 }, () => {
     const features = join(srcDir, "features");
     const offenders: string[] = [];
 
@@ -56,10 +57,10 @@ describe("appShellFeatureBoundaries (T3.5/T3.6/T3.7)", () => {
         }
         // 禁止 features 直达 app-shell/ 内部（domains/assembly/sections）
         if (/from\s+["'][^"']*app-shell\//.test(text)) {
-          offenders.push(`${relative(srcDir, p)}: direct app-shell/ import`);
+          offenders.push(`${relative(srcDir, p).split(sep).join("/")}: direct app-shell/ import`);
           continue;
         }
-        const rel = relative(srcDir, p);
+        const rel = relative(srcDir, p).split(sep).join("/");
         if (!FEATURE_SHELL_BRIDGE_ALLOWLIST.has(rel)) {
           offenders.push(`${rel}: unlisted app-shell-parts bridge`);
         }

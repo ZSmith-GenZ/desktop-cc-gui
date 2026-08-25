@@ -29,7 +29,8 @@ function listTsFiles(dir: string, out: string[] = []): string[] {
 }
 
 describe("appShellFlattenGate (T2.5)", () => {
-  it("bans production full-flatten outside domain contexts module", () => {
+  // 冷盘全量文件遍历在 Windows 上可能超过默认 5s 超时
+  it("bans production full-flatten outside domain contexts module", { timeout: 30_000 }, () => {
     const files = listTsFiles(srcRoot);
     const offenders: string[] = [];
     for (const file of files) {
