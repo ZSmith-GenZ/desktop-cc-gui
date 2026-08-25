@@ -177,7 +177,7 @@ const memory = {
     offlineStep1: "/plugin marketplace add thedotmack/claude-mem",
     offlineStep2: "/plugin install claude-mem",
     offlineStep3: "Restart Claude Code in terminal",
-    offlineStep4: "Restart ccgui",
+    offlineStep4: "Restart GZ Hub",
   },
   memoryPick: {
     regionLabel: "Memory reference pick",
@@ -185,7 +185,7 @@ const memory = {
     roleDesc: "Before send · local retrieval · model not called yet",
     roleDescReady: "Before send · match done · pick then send",
     match: {
-      brand: "ccgui · matching project memory",
+      brand: "GZ Hub · matching project memory",
       sub: "Local retrieval in progress; pick when ready; no hits continue send…",
     },
     listTitle: {

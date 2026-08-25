@@ -342,30 +342,10 @@ async function bootstrap() {
     fallbackDelayMs: 800,
     busyTimeoutMs: 4_000,
   });
-  scheduleDeferredBaiduTongji();
   // Cold-start: warm the vendor-markdown chunk during idle once the startup
   // gate opens, so the first message render does not compile it on the
   // user's first-click path (no-op until startup-gate-ready).
   scheduleFullMarkdownRuntimePrewarm();
-}
-
-/**
- * P1-2: install analytics after shell-ready on idle / first interaction,
- * never on the synchronous cold-start critical path.
- */
-function scheduleDeferredBaiduTongji() {
-  scheduleAfterStartupGateReady(() => {
-    void import("./services/baiduTongji")
-      .then(({ installBaiduTongji }) => {
-        installBaiduTongji();
-      })
-      .catch((error) => {
-        console.warn(
-          "[bootstrap] deferred Baidu Tongji install failed",
-          error instanceof Error ? error.message : String(error),
-        );
-      });
-  });
 }
 
 export async function startApp() {

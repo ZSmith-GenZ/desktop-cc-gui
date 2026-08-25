@@ -99,13 +99,21 @@
     ],
     "grok": [
       {
-        "id": "grok-build",
-        "label": "Grok Build",
+        "id": "grok-4.6",
+        "label": "Grok 4.6",
         "description": "",
         "provider": "grok",
         "protocol": "grok",
         "lifecycle": "fallback",
         "default": true
+      },
+      {
+        "id": "grok-4.5",
+        "label": "Grok 4.5",
+        "description": "",
+        "provider": "grok",
+        "protocol": "grok",
+        "lifecycle": "fallback"
       }
     ],
     "kimi": [
