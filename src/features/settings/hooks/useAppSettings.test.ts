@@ -145,7 +145,13 @@ describe("useAppSettings", () => {
     expect(result.current.settings.codexUnifiedExecPolicy).toBe("inherit");
     expect(result.current.settings.backendMode).toBe("remote");
     expect(result.current.settings.remoteBackendHost).toBe("example:1234");
-    expect(result.current.settings.disabledCliEngines).toEqual([]);
+    expect(result.current.settings.disabledCliEngines).toEqual([
+      "kimi",
+      "pi",
+      "qoder",
+      "dsh",
+      "opencode",
+    ]);
     expect(result.current.settings.claudeBin).toBeNull();
     expect(result.current.settings.codexAutoCompactionEnabled).toBe(true);
     expect(result.current.settings.codexAutoCompactionThresholdPercent).toBe(
@@ -642,7 +648,13 @@ describe("useAppSettings", () => {
       DEFAULT_CODE_FONT_FAMILY,
     );
     expect(result.current.settings.backendMode).toBe("local");
-    expect(result.current.settings.disabledCliEngines).toEqual([]);
+    expect(result.current.settings.disabledCliEngines).toEqual([
+      "kimi",
+      "pi",
+      "qoder",
+      "dsh",
+      "opencode",
+    ]);
     expect(result.current.settings.interruptShortcut).toBeTruthy();
     expect(result.current.settings.performanceCompatibilityModeEnabled).toBe(
       false,

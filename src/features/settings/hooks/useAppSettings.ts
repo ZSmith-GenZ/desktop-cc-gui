@@ -254,7 +254,9 @@ const defaultSettings: AppSettings = {
   codexBin: null,
   codexArgs: null,
   terminalShellPath: null,
-  disabledCliEngines: [],
+  // GZ Hub ships lean: only Claude / Codex / Gemini / Grok visible out of the
+  // box; the rest stay installed and can be re-enabled in CLI configuration.
+  disabledCliEngines: ["kimi", "pi", "qoder", "dsh", "opencode"],
   sessionAttributionMode: "related",
   backendMode: "local",
   remoteBackendHost: "127.0.0.1:4732",
@@ -263,7 +265,8 @@ const defaultSettings: AppSettings = {
   webServiceToken: null,
   systemProxyEnabled: false,
   systemProxyUrl: null,
-  defaultAccessMode: "full-access",
+  // Claude Code parity: prompt for permissions by default instead of bypassing.
+  defaultAccessMode: "default",
   composerModelShortcut: "cmd+shift+m",
   composerAccessShortcut: "cmd+shift+a",
   composerReasoningShortcut: "cmd+shift+r",

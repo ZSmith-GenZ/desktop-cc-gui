@@ -4,9 +4,9 @@ const lockScreen = {
     lock: "Lock Screen",
     locked: "Locked",
     brandKicker: "Codemoss Product Atlas",
-    title: "ccgui Secure Lock · Engineering Capability Overview",
+    title: "GZ Hub Secure Lock · Engineering Capability Overview",
     description:
-      "Threads and tasks keep running in the background. Use this lock screen to review the full ccgui delivery loop: planning, execution orchestration, review, and shipping.",
+      "Threads and tasks keep running in the background. Use this lock screen to review the full GZ Hub delivery loop: planning, execution orchestration, review, and shipping.",
     tabLabel: "Lock screen tab navigation",
     tabs: {
       live: "Live Sessions",
@@ -21,9 +21,9 @@ const lockScreen = {
     liveRunning: "Running",
     capabilityTitle: "Capability Atlas",
     capabilityDesc:
-      "ccgui is not just a chat shell. It is a local-first engineering workspace designed for production flow.",
+      "GZ Hub is not just a chat shell. It is a local-first engineering workspace designed for production flow.",
     journeyTitle: "Typical Delivery Journey",
-    journeyDesc: "Most changes move through this sequence in ccgui:",
+    journeyDesc: "Most changes move through this sequence in GZ Hub:",
     elementsTitle: "Element Guide",
     elementsDesc:
       "Use this page to quickly review each core module and its responsibility.",

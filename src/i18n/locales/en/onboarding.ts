@@ -1,7 +1,7 @@
 const onboarding = {
   onboarding: {
     welcome: {
-      title: "Welcome to CC GUI",
+      title: "Welcome to GZ Hub",
       subtitle: "Realize the programming dreams of 100 million people",
       start: "Get started",
     },
@@ -30,7 +30,7 @@ const onboarding = {
       },
       none: {
         title: "I haven’t used any of these",
-        hint: "Stay in CC GUI for now. You can pick an editor later in Settings."
+        hint: "Stay in GZ Hub for now. You can pick an editor later in Settings."
       },
     },
     cli: {
@@ -91,7 +91,7 @@ const onboarding = {
     done: {
       title: "You’re ready",
       subtitle: "You can change any of this later.",
-      enter: "Enter CC GUI",
+      enter: "Enter GZ Hub",
       ide: "Editor",
       engine: "Engine",
       unset: "Not set",

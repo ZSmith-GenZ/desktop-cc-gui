@@ -617,7 +617,7 @@ const settings = {
     terminalShellPathClear: "Clear terminal shell path",
     behaviorProxyTitle: "Network Proxy",
     behaviorProxyDesc:
-      "When enabled, ccgui and its networked child processes prefer this proxy.",
+      "When enabled, GZ Hub and its networked child processes prefer this proxy.",
     behaviorProxyEnabled: "Enable network proxy",
     behaviorProxyEnabledDesc:
       "Used by Codex, OpenCode, Git remote operations, and other network flows.",
@@ -1789,7 +1789,7 @@ const settings = {
     },
     cliValidationTitle: "CLI Validation",
     cliValidationDescription:
-      "Validate the CLIs used by ccgui, choose the shared execution backend once, and switch diagnostics between Codex and Claude Code.",
+      "Validate the CLIs used by GZ Hub, choose the shared execution backend once, and switch diagnostics between Codex and Claude Code.",
     cliExecutionBackendTitle: "Execution backend",
     cliExecutionBackendDescription:
       "These transport settings are shared by Codex and Claude Code runtime requests.",
@@ -1811,7 +1811,7 @@ const settings = {
     claudeDescription:
       "Configure Claude Code CLI providers and local settings used by ccgui.",
     codexDescription:
-      "Configure the Codex CLI used by ccgui and validate the install.",
+      "Configure the Codex CLI used by GZ Hub and validate the install.",
     defaultClaudePath: "Default Claude Code path",
     claudePlaceholder: "claude",
     kimiDescription:
@@ -1870,7 +1870,7 @@ const settings = {
     codexArgsDescSuffix: ". Use quotes for values with spaces.",
     codexLaunchConfigurationTitle: "Launch Configuration",
     codexLaunchConfigurationDescription:
-      "Preview the exact Codex executable and arguments ccgui will use on the next launch.",
+      "Preview the exact Codex executable and arguments GZ Hub will use on the next launch.",
     previewLaunch: "Preview launch",
     previewingLaunch: "Previewing launch...",
     codexLaunchPreviewTitle: "Launch preview",
@@ -1969,7 +1969,7 @@ const settings = {
     runtimeEngineObservationDescription:
       "Split managed runtimes and process trees by engine to pinpoint where background processes come from.",
     runtimeEngineObservationScopeNote:
-      "These metrics count ccgui-managed runtime instances and process trees, not the engine selected in the current chat tab. Claude /status and /mcp commands are passed to the Claude CLI; Codex counts usually represent the GUI background app-server/runtime.",
+      "These metrics count GZ Hub-managed runtime instances and process trees, not the engine selected in the current chat tab. Claude /status and /mcp commands are passed to the Claude CLI; Codex counts usually represent the GUI background app-server/runtime.",
     runtimeEngineCodex: "Codex",
     runtimeEngineClaude: "Claude",
     runtimeEngineGemini: "Gemini",
@@ -2157,7 +2157,7 @@ const settings = {
     remoteBackendHostAriaLabel: "Remote backend host",
     remoteBackendTokenAriaLabel: "Remote backend token",
     remoteBackendDesc:
-      "Start the daemon separately and point ccgui to it (host:port + token).",
+      "Start the daemon separately and point GZ Hub to it (host:port + token).",
     webServiceTitle: "Web service",
     webServiceDescription:
       "Manage the browser-accessible Web service exposed by the daemon.",
